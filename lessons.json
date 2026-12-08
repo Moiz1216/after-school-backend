@@ -1,0 +1,14 @@
+[
+  { "topic": "Maths",       "location": "Hendon",        "price": 100, "space": 5, "icon": "fa-calculator",  "image": "maths.svg" },
+  { "topic": "English",     "location": "Colindale",     "price": 80,  "space": 5, "icon": "fa-book",        "image": "english.svg" },
+  { "topic": "Science",     "location": "Brent Cross",   "price": 90,  "space": 5, "icon": "fa-flask",       "image": "science.svg" },
+  { "topic": "Music",       "location": "Golders Green", "price": 95,  "space": 5, "icon": "fa-music",       "image": "music.svg" },
+  { "topic": "Art",         "location": "Hendon",        "price": 70,  "space": 5, "icon": "fa-paint-brush", "image": "art.svg" },
+  { "topic": "Coding",      "location": "Mill Hill",     "price": 120, "space": 5, "icon": "fa-laptop",      "image": "coding.svg" },
+  { "topic": "Football",    "location": "Barnet",        "price": 60,  "space": 5, "icon": "fa-futbol-o",    "image": "football.svg" },
+  { "topic": "Swimming",    "location": "Finchley",      "price": 85,  "space": 5, "icon": "fa-tint",        "image": "swimming.svg" },
+  { "topic": "Chess",       "location": "Edgware",       "price": 50,  "space": 5, "icon": "fa-puzzle-piece","image": "chess.svg" },
+  { "topic": "Drama",       "location": "Colindale",     "price": 75,  "space": 5, "icon": "fa-users",       "image": "drama.svg" },
+  { "topic": "French",      "location": "Wembley",       "price": 65,  "space": 5, "icon": "fa-language",    "image": "french.svg" },
+  { "topic": "Photography", "location": "Kingsbury",     "price": 110, "space": 5, "icon": "fa-camera",      "image": "photography.svg" }
+]
