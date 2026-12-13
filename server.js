@@ -1,6 +1,6 @@
-// ===============================================================
+
 //  After-School Lessons - Express.js REST API (CST3144)
-// ===============================================================
+
 
 const express = require("express"); // Requires the Express module
 const cors = require("cors");       // Lets the front end (GitHub Pages) call this server
@@ -11,9 +11,9 @@ const path = require("path");       // Helps build folder paths
 // on render.com the same values are set as Environment Variables)
 require("dotenv").config({ path: "./config.env", quiet: true });
 
-// ---------------------------------------------------------------
+
 //  MongoDB connection (native Node.js driver, no Mongoose)
-// ---------------------------------------------------------------
+
 const { MongoClient, ObjectId } = require("mongodb");
 
 const uri = process.env.MONGODB_PREFIX +
