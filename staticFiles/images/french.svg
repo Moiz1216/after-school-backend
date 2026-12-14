@@ -1,6 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
-  <rect width="400" height="250" rx="16" fill="#8e44ad"/>
-  <circle cx="330" cy="60" r="90" fill="#ffffff" opacity="0.12"/>
-  <circle cx="60" cy="220" r="70" fill="#ffffff" opacity="0.10"/>
-  <text x="200" y="140" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#ffffff" text-anchor="middle">French</text>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#748ffc"/><stop offset="1" stop-color="#364fc7"/></linearGradient></defs>
+  <rect width="400" height="250" fill="url(#g)"/>
+  <circle cx="350" cy="30" r="90" fill="#ffffff" opacity="0.10">
+    <animate attributeName="r" values="90;104;90" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="40" cy="230" r="70" fill="#ffffff" opacity="0.08">
+    <animate attributeName="r" values="70;58;70" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="3s" repeatCount="indefinite"/>
+   <rect x="110" y="44" width="60" height="100" fill="#1c3faa"/><rect x="170" y="44" width="60" height="100" fill="#ffffff"/><rect x="230" y="44" width="60" height="100" fill="#e03131"/>
+   <rect x="110" y="44" width="180" height="100" rx="4" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+   <text x="200" y="182" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#ffffff" text-anchor="middle">Bonjour !</text>
+  </g>
+  <text x="200" y="228" font-size="26" letter-spacing="2" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#ffffff" text-anchor="middle">FRENCH</text>
 </svg>

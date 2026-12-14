@@ -222,19 +222,29 @@ app.get("/enrolment/:lessonid", async (req, res) => {
             return res.status(400).send({ error: "Invalid lesson id" });
         }
 
-        // all orders that contain this lesson
+        // all orders that contain this lesson (in "lessons" or in "lessonIDs")
         let orders = await db.collection("orders")
-            .find({ "lessons.lessonId": lessonId })
+            .find({ $or: [{ "lessons.lessonId": lessonId }, { lessonIDs: lessonId }] })
             .toArray();
 
         // add up the spaces bought for this lesson in every order
         let enrolment = 0;
         for (let i = 0; i < orders.length; i++) {
             let items = orders[i].lessons;
-            for (let j = 0; j < items.length; j++) {
-                if (items[j].lessonId === lessonId) {
-                    enrolment = enrolment + items[j].spaces;
+
+            if (Array.isArray(items)) {
+                // order from the website: it lists the spaces for each lesson
+                for (let j = 0; j < items.length; j++) {
+                    if (items[j].lessonId === lessonId) {
+                        enrolment = enrolment + items[j].spaces;
+                    }
                 }
+            } else if (orders[i].lessonIDs.length === 1) {
+                // order with one lesson (e.g. from Postman): all its spaces are for this lesson
+                enrolment = enrolment + (Number(orders[i].spaces) || 1);
+            } else {
+                // order with several lessons and no detail: count one space
+                enrolment = enrolment + 1;
             }
         }
 

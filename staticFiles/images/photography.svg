@@ -1,6 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
-  <rect width="400" height="250" rx="16" fill="#d35400"/>
-  <circle cx="330" cy="60" r="90" fill="#ffffff" opacity="0.12"/>
-  <circle cx="60" cy="220" r="70" fill="#ffffff" opacity="0.10"/>
-  <text x="200" y="140" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#ffffff" text-anchor="middle">Photography</text>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd43b"/><stop offset="1" stop-color="#e67700"/></linearGradient></defs>
+  <rect width="400" height="250" fill="url(#g)"/>
+  <circle cx="350" cy="30" r="90" fill="#ffffff" opacity="0.10">
+    <animate attributeName="r" values="90;104;90" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="40" cy="230" r="70" fill="#ffffff" opacity="0.08">
+    <animate attributeName="r" values="70;58;70" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="3s" repeatCount="indefinite"/>
+   <path d="M108 72 L160 72 L174 50 L226 50 L240 72 L292 72 Q304 72 304 84 L304 152 Q304 164 292 164 L108 164 Q96 164 96 152 L96 84 Q96 72 108 72 Z" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+   <circle cx="200" cy="116" r="32" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="200" cy="116" r="14" fill="#ffffff"/>
+   <circle cx="276" cy="92" r="7" fill="#ffffff"/>
+  </g>
+  <text x="200" y="226" font-size="26" letter-spacing="2" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#ffffff" text-anchor="middle">PHOTOGRAPHY</text>
 </svg>

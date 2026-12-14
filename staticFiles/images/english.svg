@@ -1,6 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
-  <rect width="400" height="250" rx="16" fill="#3498db"/>
-  <circle cx="330" cy="60" r="90" fill="#ffffff" opacity="0.12"/>
-  <circle cx="60" cy="220" r="70" fill="#ffffff" opacity="0.10"/>
-  <text x="200" y="140" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#ffffff" text-anchor="middle">English</text>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4dabf7"/><stop offset="1" stop-color="#1c5fb0"/></linearGradient></defs>
+  <rect width="400" height="250" fill="url(#g)"/>
+  <circle cx="350" cy="30" r="90" fill="#ffffff" opacity="0.10">
+    <animate attributeName="r" values="90;104;90" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="40" cy="230" r="70" fill="#ffffff" opacity="0.08">
+    <animate attributeName="r" values="70;58;70" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="3s" repeatCount="indefinite"/>
+   <path d="M200 60 C170 42 130 42 104 54 L104 156 C130 144 170 144 200 162 C230 144 270 144 296 156 L296 54 C270 42 230 42 200 60 Z" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+   <line x1="200" y1="60" x2="200" y2="162" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+   <text x="152" y="118" font-size="40" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text><text x="248" y="118" font-size="40" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#ffffff" text-anchor="middle">b</text>
+  </g>
+  <text x="200" y="226" font-size="26" letter-spacing="2" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#ffffff" text-anchor="middle">ENGLISH</text>
 </svg>

@@ -1,6 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
-  <rect width="400" height="250" rx="16" fill="#c0392b"/>
-  <circle cx="330" cy="60" r="90" fill="#ffffff" opacity="0.12"/>
-  <circle cx="60" cy="220" r="70" fill="#ffffff" opacity="0.10"/>
-  <text x="200" y="140" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#ffffff" text-anchor="middle">Drama</text>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f783ac"/><stop offset="1" stop-color="#a61e4d"/></linearGradient></defs>
+  <rect width="400" height="250" fill="url(#g)"/>
+  <circle cx="350" cy="30" r="90" fill="#ffffff" opacity="0.10">
+    <animate attributeName="r" values="90;104;90" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="40" cy="230" r="70" fill="#ffffff" opacity="0.08">
+    <animate attributeName="r" values="70;58;70" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="3s" repeatCount="indefinite"/>
+   <path d="M108 52 L188 52 L188 108 Q188 150 148 158 Q108 150 108 108 Z" fill="#ffffff"/>
+   <g fill="#a61e4d"><circle cx="132" cy="88" r="7"/><circle cx="164" cy="88" r="7"/></g>
+   <path d="M128 118 Q148 140 168 118" fill="none" stroke="#a61e4d" stroke-width="6" stroke-linecap="round"/>
+   <path d="M212 70 L292 70 L292 126 Q292 168 252 176 Q212 168 212 126 Z" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+   <g fill="#ffffff"><circle cx="236" cy="106" r="7"/><circle cx="268" cy="106" r="7"/></g>
+   <path d="M232 148 Q252 128 272 148" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="200" y="226" font-size="26" letter-spacing="2" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#ffffff" text-anchor="middle">DRAMA</text>
 </svg>
